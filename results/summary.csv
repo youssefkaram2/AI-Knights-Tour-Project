@@ -1,0 +1,46 @@
+experiment,algorithm,n,setting,runs,success_rate_pct,mean_fitness_pct,std_fitness_pct,mean_generations,mean_time_s
+convergence,GA,8,population 100,10,0.0,92.54,2.01,400.0,0.4812
+convergence,MA,14,population 50,10,100.0,100.0,0.0,6.9,0.3031
+convergence,MA,8,population 100,10,100.0,100.0,0.0,1.2,0.0209
+selection,GA,6,tournament,10,0.0,93.71,2.49,200.0,0.0929
+selection,GA,6,roulette,10,0.0,91.14,2.98,200.0,0.0745
+selection,GA,6,rank,10,0.0,91.71,2.37,200.0,0.0718
+crossover,GA,6,OX (order),10,0.0,93.71,2.49,200.0,0.0962
+crossover,GA,6,PMX (partially mapped),10,10.0,94.0,3.25,197.6,0.0974
+mutation,GA,6,swap,10,0.0,91.71,3.25,200.0,0.0911
+mutation,GA,6,inversion,10,0.0,94.0,2.0,200.0,0.0926
+mutation,GA,6,mixed,10,0.0,93.71,2.49,200.0,0.0932
+survivor,GA,6,generational + elitism,10,0.0,93.71,2.49,200.0,0.0925
+survivor,GA,6,mu + lambda,10,0.0,94.57,1.54,200.0,0.0953
+elitism,GA,6,elite size 0,10,0.0,90.86,2.14,200.0,0.0969
+elitism,GA,6,elite size 1,10,0.0,93.14,2.29,200.0,0.0975
+elitism,GA,6,elite size 2,10,0.0,93.71,2.49,200.0,0.0957
+elitism,GA,6,elite size 5,10,0.0,93.14,3.43,200.0,0.0849
+population,GA,6,population 10,10,0.0,87.71,2.23,200.0,0.0154
+population,GA,6,population 25,10,0.0,92.57,2.29,200.0,0.0439
+population,GA,6,population 50,10,0.0,93.71,2.49,200.0,0.0907
+population,GA,6,population 100,10,20.0,94.86,3.33,179.3,0.1659
+selection,MA,14,tournament,10,100.0,100.0,0.0,21.7,0.1918
+selection,MA,14,roulette,10,90.0,99.95,0.15,30.6,0.4236
+selection,MA,14,rank,10,100.0,100.0,0.0,14.8,0.1917
+crossover,MA,14,OX (order),10,100.0,100.0,0.0,21.7,0.1934
+crossover,MA,14,PMX (partially mapped),10,100.0,100.0,0.0,9.8,0.1643
+mutation,MA,14,swap,10,100.0,100.0,0.0,28.5,0.2261
+mutation,MA,14,inversion,10,90.0,99.95,0.15,19.6,0.1837
+mutation,MA,14,mixed,10,100.0,100.0,0.0,21.7,0.1986
+survivor,MA,14,generational + elitism,10,100.0,100.0,0.0,21.7,0.1935
+survivor,MA,14,mu + lambda,10,90.0,99.95,0.15,21.8,0.2139
+elitism,MA,14,elite size 0,10,100.0,100.0,0.0,9.0,0.1393
+elitism,MA,14,elite size 1,10,90.0,99.95,0.15,15.1,0.165
+elitism,MA,14,elite size 2,10,100.0,100.0,0.0,21.7,0.1948
+elitism,MA,14,elite size 5,10,100.0,100.0,0.0,12.0,0.1277
+population,MA,14,population 5,10,10.0,99.03,0.54,74.0,0.0868
+population,MA,14,population 10,10,70.0,99.85,0.24,39.3,0.1175
+population,MA,14,population 20,10,100.0,100.0,0.0,21.7,0.2043
+population,MA,14,population 50,10,100.0,100.0,0.0,6.9,0.3158
+local_search,GA/MA,8,GA (no local search),10,0.0,85.56,2.7,100.0,0.0338
+local_search,GA/MA,8,MA rate 0.1,10,100.0,100.0,0.0,7.4,0.0082
+local_search,GA/MA,8,MA rate 0.5,10,100.0,100.0,0.0,3.0,0.0116
+local_search,GA/MA,8,MA rate 1.0,10,100.0,100.0,0.0,1.7,0.0119
+local_search,GA/MA,8,MA steps 5,10,100.0,100.0,0.0,9.1,0.0154
+local_search,GA/MA,8,MA steps 50,10,100.0,100.0,0.0,1.7,0.0107

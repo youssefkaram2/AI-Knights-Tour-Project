@@ -1,0 +1,451 @@
+experiment,algorithm,n,setting,run,success,fitness,max_fitness,generations,time_s
+convergence,GA,8,population 100,0,False,60,63,400,0.475487
+convergence,GA,8,population 100,1,False,60,63,400,0.464175
+convergence,GA,8,population 100,2,False,57,63,400,0.479542
+convergence,GA,8,population 100,3,False,58,63,400,0.468548
+convergence,GA,8,population 100,4,False,59,63,400,0.45817
+convergence,GA,8,population 100,5,False,59,63,400,0.515794
+convergence,GA,8,population 100,6,False,58,63,400,0.506117
+convergence,GA,8,population 100,7,False,57,63,400,0.483558
+convergence,GA,8,population 100,8,False,56,63,400,0.48193
+convergence,GA,8,population 100,9,False,59,63,400,0.478757
+convergence,MA,14,population 50,0,True,195,195,11,0.398863
+convergence,MA,14,population 50,1,True,195,195,6,0.258041
+convergence,MA,14,population 50,2,True,195,195,7,0.30515
+convergence,MA,14,population 50,3,True,195,195,3,0.169412
+convergence,MA,14,population 50,4,True,195,195,8,0.339553
+convergence,MA,14,population 50,5,True,195,195,8,0.369363
+convergence,MA,14,population 50,6,True,195,195,8,0.375334
+convergence,MA,14,population 50,7,True,195,195,7,0.312666
+convergence,MA,14,population 50,8,True,195,195,3,0.174035
+convergence,MA,14,population 50,9,True,195,195,8,0.328365
+convergence,MA,8,population 100,0,True,63,63,1,0.003601
+convergence,MA,8,population 100,1,True,63,63,1,0.015226
+convergence,MA,8,population 100,2,True,63,63,1,0.00631
+convergence,MA,8,population 100,3,True,63,63,2,0.042857
+convergence,MA,8,population 100,4,True,63,63,1,0.033573
+convergence,MA,8,population 100,5,True,63,63,1,0.014619
+convergence,MA,8,population 100,6,True,63,63,1,0.009754
+convergence,MA,8,population 100,7,True,63,63,1,0.030118
+convergence,MA,8,population 100,8,True,63,63,2,0.041384
+convergence,MA,8,population 100,9,True,63,63,1,0.011282
+selection,GA,6,tournament,0,False,31,35,200,0.090497
+selection,GA,6,tournament,1,False,33,35,200,0.090414
+selection,GA,6,tournament,2,False,33,35,200,0.090117
+selection,GA,6,tournament,3,False,32,35,200,0.089877
+selection,GA,6,tournament,4,False,34,35,200,0.097484
+selection,GA,6,tournament,5,False,33,35,200,0.101774
+selection,GA,6,tournament,6,False,32,35,200,0.094821
+selection,GA,6,tournament,7,False,34,35,200,0.08999
+selection,GA,6,tournament,8,False,33,35,200,0.092458
+selection,GA,6,tournament,9,False,33,35,200,0.091401
+selection,GA,6,roulette,0,False,30,35,200,0.077571
+selection,GA,6,roulette,1,False,32,35,200,0.075663
+selection,GA,6,roulette,2,False,32,35,200,0.072444
+selection,GA,6,roulette,3,False,31,35,200,0.073162
+selection,GA,6,roulette,4,False,34,35,200,0.072222
+selection,GA,6,roulette,5,False,32,35,200,0.073903
+selection,GA,6,roulette,6,False,32,35,200,0.075454
+selection,GA,6,roulette,7,False,32,35,200,0.075182
+selection,GA,6,roulette,8,False,33,35,200,0.074278
+selection,GA,6,roulette,9,False,31,35,200,0.075314
+selection,GA,6,rank,0,False,31,35,200,0.068682
+selection,GA,6,rank,1,False,32,35,200,0.070224
+selection,GA,6,rank,2,False,31,35,200,0.072144
+selection,GA,6,rank,3,False,31,35,200,0.071145
+selection,GA,6,rank,4,False,33,35,200,0.073893
+selection,GA,6,rank,5,False,33,35,200,0.072518
+selection,GA,6,rank,6,False,32,35,200,0.07325
+selection,GA,6,rank,7,False,32,35,200,0.071408
+selection,GA,6,rank,8,False,33,35,200,0.072445
+selection,GA,6,rank,9,False,33,35,200,0.072142
+crossover,GA,6,OX (order),0,False,31,35,200,0.089851
+crossover,GA,6,OX (order),1,False,33,35,200,0.095178
+crossover,GA,6,OX (order),2,False,33,35,200,0.090358
+crossover,GA,6,OX (order),3,False,32,35,200,0.107361
+crossover,GA,6,OX (order),4,False,34,35,200,0.105925
+crossover,GA,6,OX (order),5,False,33,35,200,0.100583
+crossover,GA,6,OX (order),6,False,32,35,200,0.093322
+crossover,GA,6,OX (order),7,False,34,35,200,0.093888
+crossover,GA,6,OX (order),8,False,33,35,200,0.093602
+crossover,GA,6,OX (order),9,False,33,35,200,0.091925
+crossover,GA,6,PMX (partially mapped),0,False,31,35,200,0.095164
+crossover,GA,6,PMX (partially mapped),1,False,33,35,200,0.093028
+crossover,GA,6,PMX (partially mapped),2,False,32,35,200,0.094961
+crossover,GA,6,PMX (partially mapped),3,False,32,35,200,0.093884
+crossover,GA,6,PMX (partially mapped),4,True,35,35,176,0.087667
+crossover,GA,6,PMX (partially mapped),5,False,33,35,200,0.1073
+crossover,GA,6,PMX (partially mapped),6,False,32,35,200,0.097826
+crossover,GA,6,PMX (partially mapped),7,False,34,35,200,0.10239
+crossover,GA,6,PMX (partially mapped),8,False,33,35,200,0.105202
+crossover,GA,6,PMX (partially mapped),9,False,34,35,200,0.096726
+mutation,GA,6,swap,0,False,30,35,200,0.091494
+mutation,GA,6,swap,1,False,32,35,200,0.092913
+mutation,GA,6,swap,2,False,31,35,200,0.09256
+mutation,GA,6,swap,3,False,31,35,200,0.090195
+mutation,GA,6,swap,4,False,34,35,200,0.090139
+mutation,GA,6,swap,5,False,33,35,200,0.090815
+mutation,GA,6,swap,6,False,32,35,200,0.089125
+mutation,GA,6,swap,7,False,33,35,200,0.087464
+mutation,GA,6,swap,8,False,33,35,200,0.096886
+mutation,GA,6,swap,9,False,32,35,200,0.089871
+mutation,GA,6,inversion,0,False,32,35,200,0.090495
+mutation,GA,6,inversion,1,False,33,35,200,0.090834
+mutation,GA,6,inversion,2,False,32,35,200,0.090817
+mutation,GA,6,inversion,3,False,34,35,200,0.091349
+mutation,GA,6,inversion,4,False,34,35,200,0.090617
+mutation,GA,6,inversion,5,False,33,35,200,0.090229
+mutation,GA,6,inversion,6,False,33,35,200,0.090279
+mutation,GA,6,inversion,7,False,33,35,200,0.089701
+mutation,GA,6,inversion,8,False,33,35,200,0.101769
+mutation,GA,6,inversion,9,False,32,35,200,0.099971
+mutation,GA,6,mixed,0,False,31,35,200,0.095954
+mutation,GA,6,mixed,1,False,33,35,200,0.102185
+mutation,GA,6,mixed,2,False,33,35,200,0.092207
+mutation,GA,6,mixed,3,False,32,35,200,0.092407
+mutation,GA,6,mixed,4,False,34,35,200,0.091637
+mutation,GA,6,mixed,5,False,33,35,200,0.091
+mutation,GA,6,mixed,6,False,32,35,200,0.092101
+mutation,GA,6,mixed,7,False,34,35,200,0.09183
+mutation,GA,6,mixed,8,False,33,35,200,0.092127
+mutation,GA,6,mixed,9,False,33,35,200,0.090523
+survivor,GA,6,generational + elitism,0,False,31,35,200,0.097683
+survivor,GA,6,generational + elitism,1,False,33,35,200,0.090814
+survivor,GA,6,generational + elitism,2,False,33,35,200,0.092415
+survivor,GA,6,generational + elitism,3,False,32,35,200,0.091428
+survivor,GA,6,generational + elitism,4,False,34,35,200,0.093935
+survivor,GA,6,generational + elitism,5,False,33,35,200,0.092207
+survivor,GA,6,generational + elitism,6,False,32,35,200,0.091608
+survivor,GA,6,generational + elitism,7,False,34,35,200,0.090308
+survivor,GA,6,generational + elitism,8,False,33,35,200,0.089579
+survivor,GA,6,generational + elitism,9,False,33,35,200,0.094908
+survivor,GA,6,mu + lambda,0,False,32,35,200,0.094564
+survivor,GA,6,mu + lambda,1,False,33,35,200,0.094164
+survivor,GA,6,mu + lambda,2,False,33,35,200,0.095947
+survivor,GA,6,mu + lambda,3,False,33,35,200,0.09836
+survivor,GA,6,mu + lambda,4,False,34,35,200,0.09557
+survivor,GA,6,mu + lambda,5,False,33,35,200,0.097343
+survivor,GA,6,mu + lambda,6,False,33,35,200,0.09467
+survivor,GA,6,mu + lambda,7,False,34,35,200,0.094222
+survivor,GA,6,mu + lambda,8,False,33,35,200,0.093695
+survivor,GA,6,mu + lambda,9,False,33,35,200,0.09479
+elitism,GA,6,elite size 0,0,False,31,35,200,0.095805
+elitism,GA,6,elite size 0,1,False,32,35,200,0.095675
+elitism,GA,6,elite size 0,2,False,33,35,200,0.096653
+elitism,GA,6,elite size 0,3,False,31,35,200,0.095507
+elitism,GA,6,elite size 0,4,False,32,35,200,0.098327
+elitism,GA,6,elite size 0,5,False,32,35,200,0.096219
+elitism,GA,6,elite size 0,6,False,31,35,200,0.097185
+elitism,GA,6,elite size 0,7,False,32,35,200,0.099649
+elitism,GA,6,elite size 0,8,False,33,35,200,0.096949
+elitism,GA,6,elite size 0,9,False,31,35,200,0.096665
+elitism,GA,6,elite size 1,0,False,31,35,200,0.091187
+elitism,GA,6,elite size 1,1,False,33,35,200,0.090846
+elitism,GA,6,elite size 1,2,False,32,35,200,0.094772
+elitism,GA,6,elite size 1,3,False,32,35,200,0.093787
+elitism,GA,6,elite size 1,4,False,34,35,200,0.095458
+elitism,GA,6,elite size 1,5,False,33,35,200,0.107387
+elitism,GA,6,elite size 1,6,False,32,35,200,0.099714
+elitism,GA,6,elite size 1,7,False,33,35,200,0.107418
+elitism,GA,6,elite size 1,8,False,33,35,200,0.10096
+elitism,GA,6,elite size 1,9,False,33,35,200,0.093311
+elitism,GA,6,elite size 2,0,False,31,35,200,0.089848
+elitism,GA,6,elite size 2,1,False,33,35,200,0.088988
+elitism,GA,6,elite size 2,2,False,33,35,200,0.091224
+elitism,GA,6,elite size 2,3,False,32,35,200,0.089978
+elitism,GA,6,elite size 2,4,False,34,35,200,0.096677
+elitism,GA,6,elite size 2,5,False,33,35,200,0.102108
+elitism,GA,6,elite size 2,6,False,32,35,200,0.103634
+elitism,GA,6,elite size 2,7,False,34,35,200,0.101608
+elitism,GA,6,elite size 2,8,False,33,35,200,0.099652
+elitism,GA,6,elite size 2,9,False,33,35,200,0.092823
+elitism,GA,6,elite size 5,0,False,30,35,200,0.087756
+elitism,GA,6,elite size 5,1,False,33,35,200,0.08691
+elitism,GA,6,elite size 5,2,False,33,35,200,0.085707
+elitism,GA,6,elite size 5,3,False,31,35,200,0.084688
+elitism,GA,6,elite size 5,4,False,34,35,200,0.083468
+elitism,GA,6,elite size 5,5,False,33,35,200,0.083408
+elitism,GA,6,elite size 5,6,False,32,35,200,0.084139
+elitism,GA,6,elite size 5,7,False,34,35,200,0.084696
+elitism,GA,6,elite size 5,8,False,33,35,200,0.083899
+elitism,GA,6,elite size 5,9,False,33,35,200,0.083952
+population,GA,6,population 10,0,False,30,35,200,0.01511
+population,GA,6,population 10,1,False,30,35,200,0.015522
+population,GA,6,population 10,2,False,32,35,200,0.015702
+population,GA,6,population 10,3,False,30,35,200,0.01546
+population,GA,6,population 10,4,False,31,35,200,0.015374
+population,GA,6,population 10,5,False,30,35,200,0.015507
+population,GA,6,population 10,6,False,32,35,200,0.015244
+population,GA,6,population 10,7,False,31,35,200,0.015517
+population,GA,6,population 10,8,False,31,35,200,0.015057
+population,GA,6,population 10,9,False,30,35,200,0.015431
+population,GA,6,population 25,0,False,31,35,200,0.044138
+population,GA,6,population 25,1,False,32,35,200,0.044025
+population,GA,6,population 25,2,False,33,35,200,0.04399
+population,GA,6,population 25,3,False,33,35,200,0.043992
+population,GA,6,population 25,4,False,34,35,200,0.044192
+population,GA,6,population 25,5,False,33,35,200,0.043343
+population,GA,6,population 25,6,False,32,35,200,0.043798
+population,GA,6,population 25,7,False,32,35,200,0.043856
+population,GA,6,population 25,8,False,32,35,200,0.043788
+population,GA,6,population 25,9,False,32,35,200,0.043972
+population,GA,6,population 50,0,False,31,35,200,0.089597
+population,GA,6,population 50,1,False,33,35,200,0.091137
+population,GA,6,population 50,2,False,33,35,200,0.091127
+population,GA,6,population 50,3,False,32,35,200,0.089627
+population,GA,6,population 50,4,False,34,35,200,0.090359
+population,GA,6,population 50,5,False,33,35,200,0.09193
+population,GA,6,population 50,6,False,32,35,200,0.091588
+population,GA,6,population 50,7,False,34,35,200,0.091357
+population,GA,6,population 50,8,False,33,35,200,0.090494
+population,GA,6,population 50,9,False,33,35,200,0.089328
+population,GA,6,population 100,0,False,32,35,200,0.185497
+population,GA,6,population 100,1,False,32,35,200,0.186702
+population,GA,6,population 100,2,False,34,35,200,0.18229
+population,GA,6,population 100,3,False,32,35,200,0.188031
+population,GA,6,population 100,4,True,35,35,25,0.024529
+population,GA,6,population 100,5,False,33,35,200,0.183135
+population,GA,6,population 100,6,False,32,35,200,0.183777
+population,GA,6,population 100,7,False,34,35,200,0.186596
+population,GA,6,population 100,8,False,33,35,200,0.182239
+population,GA,6,population 100,9,True,35,35,168,0.155836
+selection,MA,14,tournament,0,True,195,195,15,0.206769
+selection,MA,14,tournament,1,True,195,195,6,0.099969
+selection,MA,14,tournament,2,True,195,195,59,0.418469
+selection,MA,14,tournament,3,True,195,195,6,0.093526
+selection,MA,14,tournament,4,True,195,195,26,0.193145
+selection,MA,14,tournament,5,True,195,195,7,0.108386
+selection,MA,14,tournament,6,True,195,195,9,0.120834
+selection,MA,14,tournament,7,True,195,195,10,0.139879
+selection,MA,14,tournament,8,True,195,195,60,0.359721
+selection,MA,14,tournament,9,True,195,195,19,0.177377
+selection,MA,14,roulette,0,True,195,195,32,0.458858
+selection,MA,14,roulette,1,True,195,195,33,0.430437
+selection,MA,14,roulette,2,True,195,195,37,0.502692
+selection,MA,14,roulette,3,True,195,195,27,0.361807
+selection,MA,14,roulette,4,True,195,195,3,0.067051
+selection,MA,14,roulette,5,True,195,195,27,0.393641
+selection,MA,14,roulette,6,False,194,195,80,1.02145
+selection,MA,14,roulette,7,True,195,195,41,0.554792
+selection,MA,14,roulette,8,True,195,195,20,0.315924
+selection,MA,14,roulette,9,True,195,195,6,0.129629
+selection,MA,14,rank,0,True,195,195,13,0.185348
+selection,MA,14,rank,1,True,195,195,19,0.220427
+selection,MA,14,rank,2,True,195,195,30,0.284462
+selection,MA,14,rank,3,True,195,195,15,0.191586
+selection,MA,14,rank,4,True,195,195,12,0.143345
+selection,MA,14,rank,5,True,195,195,12,0.212034
+selection,MA,14,rank,6,True,195,195,18,0.220511
+selection,MA,14,rank,7,True,195,195,12,0.181067
+selection,MA,14,rank,8,True,195,195,3,0.076285
+selection,MA,14,rank,9,True,195,195,14,0.201742
+crossover,MA,14,OX (order),0,True,195,195,15,0.199873
+crossover,MA,14,OX (order),1,True,195,195,6,0.101275
+crossover,MA,14,OX (order),2,True,195,195,59,0.42422
+crossover,MA,14,OX (order),3,True,195,195,6,0.096959
+crossover,MA,14,OX (order),4,True,195,195,26,0.199671
+crossover,MA,14,OX (order),5,True,195,195,7,0.10929
+crossover,MA,14,OX (order),6,True,195,195,9,0.125113
+crossover,MA,14,OX (order),7,True,195,195,10,0.137181
+crossover,MA,14,OX (order),8,True,195,195,60,0.362565
+crossover,MA,14,OX (order),9,True,195,195,19,0.177746
+crossover,MA,14,PMX (partially mapped),0,True,195,195,10,0.176685
+crossover,MA,14,PMX (partially mapped),1,True,195,195,11,0.144168
+crossover,MA,14,PMX (partially mapped),2,True,195,195,9,0.157554
+crossover,MA,14,PMX (partially mapped),3,True,195,195,11,0.178346
+crossover,MA,14,PMX (partially mapped),4,True,195,195,5,0.116797
+crossover,MA,14,PMX (partially mapped),5,True,195,195,10,0.173528
+crossover,MA,14,PMX (partially mapped),6,True,195,195,9,0.172621
+crossover,MA,14,PMX (partially mapped),7,True,195,195,11,0.19326
+crossover,MA,14,PMX (partially mapped),8,True,195,195,9,0.159187
+crossover,MA,14,PMX (partially mapped),9,True,195,195,13,0.170728
+mutation,MA,14,swap,0,True,195,195,7,0.096151
+mutation,MA,14,swap,1,True,195,195,11,0.138658
+mutation,MA,14,swap,2,True,195,195,59,0.384635
+mutation,MA,14,swap,3,True,195,195,28,0.238598
+mutation,MA,14,swap,4,True,195,195,6,0.09426
+mutation,MA,14,swap,5,True,195,195,61,0.407629
+mutation,MA,14,swap,6,True,195,195,9,0.120023
+mutation,MA,14,swap,7,True,195,195,75,0.434275
+mutation,MA,14,swap,8,True,195,195,16,0.179587
+mutation,MA,14,swap,9,True,195,195,13,0.167517
+mutation,MA,14,inversion,0,True,195,195,10,0.116342
+mutation,MA,14,inversion,1,True,195,195,18,0.230924
+mutation,MA,14,inversion,2,True,195,195,8,0.109897
+mutation,MA,14,inversion,3,True,195,195,7,0.108766
+mutation,MA,14,inversion,4,True,195,195,6,0.104649
+mutation,MA,14,inversion,5,True,195,195,42,0.299841
+mutation,MA,14,inversion,6,False,194,195,80,0.451468
+mutation,MA,14,inversion,7,True,195,195,9,0.141463
+mutation,MA,14,inversion,8,True,195,195,8,0.136031
+mutation,MA,14,inversion,9,True,195,195,8,0.137752
+mutation,MA,14,mixed,0,True,195,195,15,0.215695
+mutation,MA,14,mixed,1,True,195,195,6,0.101403
+mutation,MA,14,mixed,2,True,195,195,59,0.433554
+mutation,MA,14,mixed,3,True,195,195,6,0.097085
+mutation,MA,14,mixed,4,True,195,195,26,0.219531
+mutation,MA,14,mixed,5,True,195,195,7,0.110094
+mutation,MA,14,mixed,6,True,195,195,9,0.125643
+mutation,MA,14,mixed,7,True,195,195,10,0.138234
+mutation,MA,14,mixed,8,True,195,195,60,0.365868
+mutation,MA,14,mixed,9,True,195,195,19,0.17857
+survivor,MA,14,generational + elitism,0,True,195,195,15,0.199542
+survivor,MA,14,generational + elitism,1,True,195,195,6,0.101506
+survivor,MA,14,generational + elitism,2,True,195,195,59,0.424244
+survivor,MA,14,generational + elitism,3,True,195,195,6,0.096827
+survivor,MA,14,generational + elitism,4,True,195,195,26,0.199321
+survivor,MA,14,generational + elitism,5,True,195,195,7,0.108864
+survivor,MA,14,generational + elitism,6,True,195,195,9,0.125495
+survivor,MA,14,generational + elitism,7,True,195,195,10,0.137745
+survivor,MA,14,generational + elitism,8,True,195,195,60,0.364414
+survivor,MA,14,generational + elitism,9,True,195,195,19,0.177156
+survivor,MA,14,mu + lambda,0,True,195,195,8,0.11875
+survivor,MA,14,mu + lambda,1,True,195,195,15,0.188518
+survivor,MA,14,mu + lambda,2,False,194,195,80,0.47708
+survivor,MA,14,mu + lambda,3,True,195,195,8,0.128898
+survivor,MA,14,mu + lambda,4,True,195,195,3,0.074339
+survivor,MA,14,mu + lambda,5,True,195,195,18,0.212178
+survivor,MA,14,mu + lambda,6,True,195,195,59,0.507714
+survivor,MA,14,mu + lambda,7,True,195,195,10,0.148506
+survivor,MA,14,mu + lambda,8,True,195,195,7,0.129228
+survivor,MA,14,mu + lambda,9,True,195,195,10,0.154121
+elitism,MA,14,elite size 0,0,True,195,195,13,0.167665
+elitism,MA,14,elite size 0,1,True,195,195,9,0.124028
+elitism,MA,14,elite size 0,2,True,195,195,3,0.070852
+elitism,MA,14,elite size 0,3,True,195,195,4,0.081163
+elitism,MA,14,elite size 0,4,True,195,195,9,0.147495
+elitism,MA,14,elite size 0,5,True,195,195,18,0.254173
+elitism,MA,14,elite size 0,6,True,195,195,3,0.081926
+elitism,MA,14,elite size 0,7,True,195,195,13,0.188641
+elitism,MA,14,elite size 0,8,True,195,195,8,0.130381
+elitism,MA,14,elite size 0,9,True,195,195,10,0.147015
+elitism,MA,14,elite size 1,0,True,195,195,12,0.176657
+elitism,MA,14,elite size 1,1,True,195,195,13,0.196091
+elitism,MA,14,elite size 1,2,True,195,195,7,0.126986
+elitism,MA,14,elite size 1,3,True,195,195,4,0.082596
+elitism,MA,14,elite size 1,4,True,195,195,5,0.095633
+elitism,MA,14,elite size 1,5,True,195,195,10,0.136358
+elitism,MA,14,elite size 1,6,False,194,195,80,0.478889
+elitism,MA,14,elite size 1,7,True,195,195,5,0.098371
+elitism,MA,14,elite size 1,8,True,195,195,9,0.140352
+elitism,MA,14,elite size 1,9,True,195,195,6,0.1177
+elitism,MA,14,elite size 2,0,True,195,195,15,0.199566
+elitism,MA,14,elite size 2,1,True,195,195,6,0.101578
+elitism,MA,14,elite size 2,2,True,195,195,59,0.42471
+elitism,MA,14,elite size 2,3,True,195,195,6,0.097084
+elitism,MA,14,elite size 2,4,True,195,195,26,0.197753
+elitism,MA,14,elite size 2,5,True,195,195,7,0.110324
+elitism,MA,14,elite size 2,6,True,195,195,9,0.12789
+elitism,MA,14,elite size 2,7,True,195,195,10,0.138938
+elitism,MA,14,elite size 2,8,True,195,195,60,0.368074
+elitism,MA,14,elite size 2,9,True,195,195,19,0.182348
+elitism,MA,14,elite size 5,0,True,195,195,19,0.151728
+elitism,MA,14,elite size 5,1,True,195,195,16,0.14735
+elitism,MA,14,elite size 5,2,True,195,195,16,0.151865
+elitism,MA,14,elite size 5,3,True,195,195,19,0.178647
+elitism,MA,14,elite size 5,4,True,195,195,8,0.102924
+elitism,MA,14,elite size 5,5,True,195,195,9,0.114258
+elitism,MA,14,elite size 5,6,True,195,195,10,0.117263
+elitism,MA,14,elite size 5,7,True,195,195,11,0.133623
+elitism,MA,14,elite size 5,8,True,195,195,7,0.102991
+elitism,MA,14,elite size 5,9,True,195,195,5,0.076123
+population,MA,14,population 5,0,False,194,195,80,0.08962
+population,MA,14,population 5,1,False,191,195,80,0.114693
+population,MA,14,population 5,2,False,193,195,80,0.08069
+population,MA,14,population 5,3,False,193,195,80,0.103329
+population,MA,14,population 5,4,False,192,195,80,0.097668
+population,MA,14,population 5,5,False,193,195,80,0.08583
+population,MA,14,population 5,6,False,193,195,80,0.097665
+population,MA,14,population 5,7,False,194,195,80,0.08549
+population,MA,14,population 5,8,True,195,195,20,0.027093
+population,MA,14,population 5,9,False,193,195,80,0.086287
+population,MA,14,population 10,0,False,194,195,80,0.197305
+population,MA,14,population 10,1,True,195,195,57,0.146018
+population,MA,14,population 10,2,True,195,195,5,0.040483
+population,MA,14,population 10,3,False,194,195,80,0.190685
+population,MA,14,population 10,4,True,195,195,7,0.052467
+population,MA,14,population 10,5,True,195,195,28,0.10148
+population,MA,14,population 10,6,True,195,195,15,0.070953
+population,MA,14,population 10,7,True,195,195,21,0.080227
+population,MA,14,population 10,8,False,194,195,80,0.217094
+population,MA,14,population 10,9,True,195,195,20,0.078307
+population,MA,14,population 20,0,True,195,195,15,0.20216
+population,MA,14,population 20,1,True,195,195,6,0.102524
+population,MA,14,population 20,2,True,195,195,59,0.459192
+population,MA,14,population 20,3,True,195,195,6,0.102396
+population,MA,14,population 20,4,True,195,195,26,0.208907
+population,MA,14,population 20,5,True,195,195,7,0.121877
+population,MA,14,population 20,6,True,195,195,9,0.142185
+population,MA,14,population 20,7,True,195,195,10,0.14873
+population,MA,14,population 20,8,True,195,195,60,0.374019
+population,MA,14,population 20,9,True,195,195,19,0.180883
+population,MA,14,population 50,0,True,195,195,11,0.405997
+population,MA,14,population 50,1,True,195,195,6,0.263139
+population,MA,14,population 50,2,True,195,195,7,0.309897
+population,MA,14,population 50,3,True,195,195,3,0.174272
+population,MA,14,population 50,4,True,195,195,8,0.346148
+population,MA,14,population 50,5,True,195,195,8,0.357848
+population,MA,14,population 50,6,True,195,195,8,0.38739
+population,MA,14,population 50,7,True,195,195,7,0.347386
+population,MA,14,population 50,8,True,195,195,3,0.194928
+population,MA,14,population 50,9,True,195,195,8,0.370737
+local_search,GA/MA,8,GA (no local search),0,False,53,63,100,0.033909
+local_search,GA/MA,8,GA (no local search),1,False,55,63,100,0.033346
+local_search,GA/MA,8,GA (no local search),2,False,55,63,100,0.033799
+local_search,GA/MA,8,GA (no local search),3,False,57,63,100,0.034446
+local_search,GA/MA,8,GA (no local search),4,False,54,63,100,0.03322
+local_search,GA/MA,8,GA (no local search),5,False,53,63,100,0.033838
+local_search,GA/MA,8,GA (no local search),6,False,50,63,100,0.033768
+local_search,GA/MA,8,GA (no local search),7,False,54,63,100,0.034912
+local_search,GA/MA,8,GA (no local search),8,False,54,63,100,0.033495
+local_search,GA/MA,8,GA (no local search),9,False,54,63,100,0.033571
+local_search,GA/MA,8,MA rate 0.1,0,True,63,63,3,0.005033
+local_search,GA/MA,8,MA rate 0.1,1,True,63,63,23,0.019624
+local_search,GA/MA,8,MA rate 0.1,2,True,63,63,9,0.010299
+local_search,GA/MA,8,MA rate 0.1,3,True,63,63,9,0.011093
+local_search,GA/MA,8,MA rate 0.1,4,True,63,63,5,0.005964
+local_search,GA/MA,8,MA rate 0.1,5,True,63,63,1,0.001923
+local_search,GA/MA,8,MA rate 0.1,6,True,63,63,8,0.010127
+local_search,GA/MA,8,MA rate 0.1,7,True,63,63,3,0.002943
+local_search,GA/MA,8,MA rate 0.1,8,True,63,63,5,0.00564
+local_search,GA/MA,8,MA rate 0.1,9,True,63,63,8,0.008858
+local_search,GA/MA,8,MA rate 0.5,0,True,63,63,4,0.013996
+local_search,GA/MA,8,MA rate 0.5,1,True,63,63,2,0.009593
+local_search,GA/MA,8,MA rate 0.5,2,True,63,63,1,0.00564
+local_search,GA/MA,8,MA rate 0.5,3,True,63,63,2,0.009207
+local_search,GA/MA,8,MA rate 0.5,4,True,63,63,1,0.001498
+local_search,GA/MA,8,MA rate 0.5,5,True,63,63,4,0.011129
+local_search,GA/MA,8,MA rate 0.5,6,True,63,63,2,0.00939
+local_search,GA/MA,8,MA rate 0.5,7,True,63,63,6,0.023181
+local_search,GA/MA,8,MA rate 0.5,8,True,63,63,3,0.011709
+local_search,GA/MA,8,MA rate 0.5,9,True,63,63,5,0.020834
+local_search,GA/MA,8,MA rate 1.0,0,True,63,63,1,0.002871
+local_search,GA/MA,8,MA rate 1.0,1,True,63,63,2,0.016133
+local_search,GA/MA,8,MA rate 1.0,2,True,63,63,1,0.006661
+local_search,GA/MA,8,MA rate 1.0,3,True,63,63,2,0.015609
+local_search,GA/MA,8,MA rate 1.0,4,True,63,63,1,0.001217
+local_search,GA/MA,8,MA rate 1.0,5,True,63,63,2,0.0153
+local_search,GA/MA,8,MA rate 1.0,6,True,63,63,1,0.008442
+local_search,GA/MA,8,MA rate 1.0,7,True,63,63,2,0.014264
+local_search,GA/MA,8,MA rate 1.0,8,True,63,63,2,0.017581
+local_search,GA/MA,8,MA rate 1.0,9,True,63,63,3,0.020972
+local_search,GA/MA,8,MA steps 5,0,True,63,63,4,0.006058
+local_search,GA/MA,8,MA steps 5,1,True,63,63,12,0.020625
+local_search,GA/MA,8,MA steps 5,2,True,63,63,8,0.013246
+local_search,GA/MA,8,MA steps 5,3,True,63,63,5,0.008872
+local_search,GA/MA,8,MA steps 5,4,True,63,63,14,0.023367
+local_search,GA/MA,8,MA steps 5,5,True,63,63,6,0.011021
+local_search,GA/MA,8,MA steps 5,6,True,63,63,9,0.014926
+local_search,GA/MA,8,MA steps 5,7,True,63,63,7,0.012385
+local_search,GA/MA,8,MA steps 5,8,True,63,63,17,0.029265
+local_search,GA/MA,8,MA steps 5,9,True,63,63,9,0.014489
+local_search,GA/MA,8,MA steps 50,0,True,63,63,1,0.002943
+local_search,GA/MA,8,MA steps 50,1,True,63,63,1,0.003653
+local_search,GA/MA,8,MA steps 50,2,True,63,63,2,0.017255
+local_search,GA/MA,8,MA steps 50,3,True,63,63,2,0.01326
+local_search,GA/MA,8,MA steps 50,4,True,63,63,1,0.001029
+local_search,GA/MA,8,MA steps 50,5,True,63,63,2,0.013955
+local_search,GA/MA,8,MA steps 50,6,True,63,63,2,0.014339
+local_search,GA/MA,8,MA steps 50,7,True,63,63,2,0.012082
+local_search,GA/MA,8,MA steps 50,8,True,63,63,2,0.015391
+local_search,GA/MA,8,MA steps 50,9,True,63,63,2,0.013549
